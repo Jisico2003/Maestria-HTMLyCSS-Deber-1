@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apoya la campaña académica de crowdfunding de Pecunia y elige una recompensa por tu aportación simulada.">
+    <title>Aporta | Pecunia</title>
+    <link rel="icon" type="image/png" href="imagenes/Logo.png">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="imagenes/Logo.png" alt="Logotipo de Pecunia" width="100" height="100">
+            Pecunia
+        </a>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="proyecto.html">Proyecto</a></li>
+                <li><a href="aporta.html">Aporta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="titulo-aporta">
+            <h1 id="titulo-aporta">Sé parte del futuro de Pecunia.</h1>
+            <p>Cada aportación nos acerca a nuestro objetivo de transformar la manera en que las personas gestionan sus finanzas. Gracias por formar parte de este proyecto.</p>
+        </section>
+
+        <section aria-labelledby="titulo-campana">
+            <h2 id="titulo-campana">Estado de la campaña</h2>
+            <p>Meta de recaudación: $10.000.</p>
+            <p>Recaudación actual: $6.500.</p>
+            <p>Porcentaje alcanzado: 65%.</p>
+            <label for="recaudacion">Progreso de la recaudación:</label>
+            <progress id="recaudacion" value="6500" max="10000">65%</progress>
+        </section>
+
+        <section aria-labelledby="titulo-formulario">
+            <h2 id="titulo-formulario">Realiza tu aportación.</h2>
+            <form action="aporta.html" method="get">
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <p>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </p>
+                    <p>
+                        <label for="apellido">Apellido:</label>
+                        <input type="text" id="apellido" name="apellido" required>
+                    </p>
+                    <p>
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" name="correo" required>
+                    </p>
+                    <p>
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Selecciona tu recompensa</legend>
+                    <p><input type="radio" id="supporter" name="recompensa" value="supporter" required> <label for="supporter">Supporter — $5</label></p>
+                    <p><input type="radio" id="starter" name="recompensa" value="starter"> <label for="starter">Starter — $15</label></p>
+                    <p><input type="radio" id="pro" name="recompensa" value="pro"> <label for="pro">Pro — $30</label></p>
+                    <p><input type="radio" id="founder" name="recompensa" value="founder"> <label for="founder">Founder — $100</label></p>
+                    <p><input type="radio" id="libre" name="recompensa" value="libre"> <label for="libre">Aportación libre sin recompensa</label></p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Detalles de la aportación</legend>
+                    <p>
+                        <label for="cantidad">Cantidad de aportación en dólares:</label>
+                        <input type="number" id="cantidad" name="cantidad" min="1" max="10000" step="0.01" required>
+                    </p>
+                    <p>
+                        <label for="mensaje">Mensaje para el equipo de Pecunia:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" cols="40"></textarea>
+                    </p>
+                    <p>
+                        <input type="checkbox" id="simulacion" name="simulacion" required>
+                        <label for="simulacion">Acepto realizar esta aportación como parte de una simulación académica</label>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Confirmar aportación</button>
+            </form>
+        </section>
+
+        <section aria-labelledby="titulo-gracias">
+            <h2 id="titulo-gracias">Gracias por creer en Pecunia.</h2>
+            <p>Con tu apoyo, estamos un paso más cerca de construir una herramienta que permita a más personas tomar el control de sus finanzas.</p>
+        </section>
+    </main>
+
+    <footer>
+        <img src="imagenes/Logo.png" alt="Logotipo de Pecunia" width="100" height="100">
+            Pecunia
+        <nav aria-label="Navegación del pie de página">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="proyecto.html">Proyecto</a></li>
+                <li><a href="aporta.html">Aporta</a></li>
+            </ul>
+        </nav>
+        <p>© 2026 Pecunia. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
